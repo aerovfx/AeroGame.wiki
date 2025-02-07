@@ -33,9 +33,9 @@ AeroVFX mang đến một pipeline **hỗ trợ AI-driven VFX**, giúp tự đ�
 
 ## Learn More  
 📌 **Muốn tìm hiểu thêm về Real-Time VFX?**  
-- [[Real-Time VFX with Aero][(https://chatgpt.com/c](https://github.com/aerovfx/AeroGame/realtime-vfx)](realtime-vfx)  
-- [[Machine Learning for VFX](https://github.com/aerovfx/AeroGame/ml-for-vfx)](ml-for-vfx)  
-- [[Houdini for Game Devs](https://github.com/aerovfx/AeroGame/houdini-for-game-devs)](houdini-for-game-devs)  
-- [[AI-Driven Asset Optimization](https://github.com/aerovfx/AeroGame/ai-asset-optimization)](ai-asset-optimization)  
+- [[Real-Time VFX with Aero][(https://github.com/aerovfx/AeroGame/wiki/realtime-vfx)](realtime-vfx)  
+- [[Machine Learning for VFX](https://github.com/aerovfx/AeroGame/wiki/ml-for-vfx)](ml-for-vfx)  
+- [[Houdini for Game Devs](https://github.com/aerovfx/AeroGame/wiki/houdini-for-game-devs)](houdini-for-game-devs)  
+- [[AI-Driven Asset Optimization](https://github.com/aerovfx/AeroGame/wiki/ai-asset-optimization)](ai-asset-optimization)  
 
 🚀 **Hãy khám phá AeroVFX để đưa Real-Time VFX lên một tầm cao mới!**
