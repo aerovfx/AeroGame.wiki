@@ -1,4 +1,3 @@
-```markdown
 # VEX Snippets  
 
 ## What are VEX Snippets?  
@@ -128,5 +127,5 @@ if (@P.y > 0.5) {
 - [[HIP Examples](https://github.com/aerovfx/AeroGame/wiki/examples)](examples) – Các file Houdini thực tế với VEX.  
 
 💡 **Tiếp tục khám phá VEX để tối ưu hóa workflow Houdini của bạn!**
-```
+
 
