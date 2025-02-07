@@ -1,19 +1,41 @@
-What is AeroVFX?
+Dưới đây là nội dung về **Real-Time VFX** dành cho AeroVFX:  
 
-AeroVFX là một hệ thống pipeline VFX kết hợp Machine Learning (ML) dành cho các dự án game thời gian thực và phim điện ảnh. Nó giúp tối ưu hóa quá trình tạo hiệu ứng hình ảnh (VFX) bằng cách ứng dụng trí tuệ nhân tạo để cải thiện hiệu suất, tự động hóa quy trình và tối ưu dữ liệu một cách thông minh.
+---
 
-Không giống như các pipeline truyền thống chỉ tập trung vào việc quản lý dữ liệu, AeroVFX tích hợp các mô hình học máy để tối ưu hóa hiệu suất dựng hình, tự động nhận diện và tinh chỉnh hiệu ứng, đồng thời hỗ trợ tạo nội dung procedural dựa trên dữ liệu thực tế.
+# Real-Time VFX with AeroVFX  
 
-Dù bạn đang tạo hiệu ứng cháy nổ, môi trường động hay hệ thống hủy diệt dựa trên vật lý, AeroVFX sẽ giúp bạn giảm đáng kể thời gian sản xuất mà vẫn duy trì chất lượng cao.
+## What is Real-Time VFX?  
+Real-time VFX là lĩnh vực tạo hiệu ứng hình ảnh (VFX) được tối ưu hóa để chạy mượt mà trong các engine như **Unreal Engine**, **Unity** hoặc các công cụ phát triển game khác. Khác với VFX truyền thống dành cho phim điện ảnh (offline rendering), **Real-Time VFX** yêu cầu tốc độ xử lý nhanh, sử dụng kỹ thuật tối ưu hóa để đảm bảo hiệu ứng đẹp mắt mà vẫn duy trì hiệu suất cao.  
 
-What can you learn here?
-Bạn muốn làm quen với Houdini, Machine Learning trong game hoặc các công nghệ VFX hiện đại? Chúng tôi có nhiều tài liệu và hướng dẫn chuyên sâu, bao gồm:
+AeroVFX mang đến một pipeline **hỗ trợ AI-driven VFX**, giúp tự động hóa việc tạo và tối ưu hiệu ứng thời gian thực, giảm tải công việc thủ công và tăng tính tương tác trong game.  
 
-Machine Learning for VFX – Cách ứng dụng AI để tạo hiệu ứng động thông minh
-Houdini for Game Devs – Ứng dụng procedural workflows vào game
-Real-Time VFX with Aero – Xây dựng hiệu ứng chạy mượt mà trong Unreal Engine và Unity
-AI-Driven Asset Optimization – Giảm thiểu tải render bằng kỹ thuật AI
-Try AeroVFX
-Muốn trải nghiệm AeroVFX? Hãy truy cập Aero Tutorials để cài đặt và bắt đầu dự án đầu tiên của bạn!
+---
 
-Để tìm hiểu sâu hơn, hãy xem Aero Codex — tài liệu đầy đủ về pipeline AeroVFX.
+## Key Features  
+
+### 1️⃣ **AI-Driven Procedural Effects**  
+- Sử dụng **Machine Learning** để dự đoán và tạo hiệu ứng phù hợp với môi trường game.  
+- Tự động tối ưu hóa particle systems và fluid simulations để giảm thiểu tải xử lý.  
+
+### 2️⃣ **Optimized Particle Systems**  
+- Hỗ trợ **GPU-based simulation** cho hiệu suất cao.  
+- Các hệ thống hạt thông minh có thể tự điều chỉnh theo vật lý môi trường game.  
+
+### 3️⃣ **Realistic & Interactive FX**  
+- Hỗ trợ **Niagara (Unreal Engine)** và **VFX Graph (Unity)** để tạo hiệu ứng chất lượng cao.  
+- Kết hợp **AI-driven shaders** để tối ưu hóa hiệu ứng ánh sáng, khói, cháy nổ và phá hủy môi trường.  
+
+### 4️⃣ **Seamless Houdini Integration**  
+- Kết nối trực tiếp Houdini với Unreal Engine / Unity để xuất VFX **HDA (Houdini Digital Assets)**.  
+- Hỗ trợ **Houdini Engine** để tạo hiệu ứng **procedural** theo thời gian thực trong game.  
+
+---
+
+## Learn More  
+📌 **Muốn tìm hiểu thêm về Real-Time VFX?**  
+- [[Real-Time VFX with Aero](https://chatgpt.com/c/realtime-vfx)](realtime-vfx)  
+- [[Machine Learning for VFX](https://chatgpt.com/c/ml-for-vfx)](ml-for-vfx)  
+- [[Houdini for Game Devs](https://chatgpt.com/c/houdini-for-game-devs)](houdini-for-game-devs)  
+- [[AI-Driven Asset Optimization](https://chatgpt.com/c/ai-asset-optimization)](ai-asset-optimization)  
+
+🚀 **Hãy khám phá AeroVFX để đưa Real-Time VFX lên một tầm cao mới!**
