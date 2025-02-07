@@ -123,9 +123,9 @@ if (@P.y > 0.5) {
 
 ## 🚀 More VEX Resources  
 📌 **Tham khảo thêm:**  
-- [[VEX for Artists](https://chatgpt.com/c/vex-for-artists)](vex-for-artists) – Hướng dẫn cơ bản về VEX.  
-- [[Python for Artists](https://chatgpt.com/c/python-for-artists)](python-for-artists) – Khi nào nên dùng Python thay vì VEX?  
-- [[HIP Examples](https://chatgpt.com/c/examples)](examples) – Các file Houdini thực tế với VEX.  
+- [[VEX for Artists](https://github.com/aerovfx/AeroGame/wiki/vex-for-artists](vex-for-artists) – Hướng dẫn cơ bản về VEX.  
+- [[Python for Artists](https://github.com/aerovfx/AeroGame/wiki/python-for-artists](python-for-artists) – Khi nào nên dùng Python thay vì VEX?  
+- [[HIP Examples](https://github.com/aerovfx/AeroGame/wiki/examples)](examples) – Các file Houdini thực tế với VEX.  
 
 💡 **Tiếp tục khám phá VEX để tối ưu hóa workflow Houdini của bạn!**
 ```
