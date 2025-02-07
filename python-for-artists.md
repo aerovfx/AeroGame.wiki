@@ -1,6 +1,3 @@
-Dưới đây là nội dung **Python for Artists** được định dạng hoàn toàn bằng Markdown:  
-
-```markdown
 # Python for Artists  
 
 ## 🎨 Python trong Houdini là gì?  
@@ -129,6 +126,6 @@ print(data)
 - [[Pipeline Tutorials](https://github.com/aerovfx/AeroGame/wiki/c/pipeline-tutorials)](pipeline-tutorials) – Tích hợp Python vào workflow.  
 
 💡 **Python giúp nghệ sĩ mở rộng giới hạn sáng tạo và tối ưu hóa quy trình trong Houdini!** 🚀  
-```
+
 
 Nếu bạn muốn bổ sung hoặc chỉnh sửa nội dung, cứ nói mình biết nhé! 🚀
